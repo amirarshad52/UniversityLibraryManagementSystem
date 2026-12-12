@@ -469,3 +469,11 @@ Do not include production secrets in the source code or GitHub repository.
 ## License
 
 See the [`LICENSE`](LICENSE) file included in this repository for the applicable license terms.
+
+## 👨‍💻 Author
+
+**Amir Arshad**
+
+GitHub: [@amirarshad52](https://github.com/amirarshad52)
+
+LinkedIn: [Amir Arshad](https://www.linkedin.com/in/aamir-arshad-40531725a/)
