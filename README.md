@@ -472,8 +472,8 @@ See the [`LICENSE`](LICENSE) file included in this repository for the applicable
 
 ## 👨‍💻 Author
 
-**Amir Arshad**
+**Aamir Arshad**
 
 GitHub: [@amirarshad52](https://github.com/amirarshad52)
 
-LinkedIn: [Amir Arshad](https://www.linkedin.com/in/aamir-arshad-40531725a/)
+LinkedIn: [Aamir Arshad](https://www.linkedin.com/in/aamir-arshad-40531725a/)
